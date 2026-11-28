@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "danila_ai_companion",
+  "version": "${version}",
+  "name": "Danila AI Companion",
+  "description": "Голосовой ИИ-компаньон на базе Ollama для Minecraft 26.2",
+  "authors": ["Danila"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.danila.companion.DanilaCompanion"
+    ],
+    "client": [
+      "ru.danila.companion.client.DanilaCompanionClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
